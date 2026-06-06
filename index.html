@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>I love u</title>
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+        <link
+            href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Poppins:wght@300;400;600&display=swap"
+            rel="stylesheet"
+        />
+        <link rel="stylesheet" href="style.css" />
+    </head>
+    <body>
+        <main class="app">
+            <section class="screen screen-lock active" id="lockScreen">
+                <div class="lock-shell">
+                    <div class="lock-shackle" aria-hidden="true"></div>
+                    <div class="lock-card">
+                        <div class="lock-icon" aria-hidden="true">
+                            &#128274;
+                        </div>
+                        <h1>Ingresa la clave</h1>
+
+                        <form class="pin-form" id="pinForm">
+                            <div
+                                class="pin-inputs"
+                                aria-label="Clave de 4 digitos"
+                            >
+                                <input
+                                    class="pin-box"
+                                    type="password"
+                                    inputmode="numeric"
+                                    maxlength="1"
+                                    autocomplete="off"
+                                />
+                                <input
+                                    class="pin-box"
+                                    type="password"
+                                    inputmode="numeric"
+                                    maxlength="1"
+                                    autocomplete="off"
+                                />
+                                <input
+                                    class="pin-box"
+                                    type="password"
+                                    inputmode="numeric"
+                                    maxlength="1"
+                                    autocomplete="off"
+                                />
+                                <input
+                                    class="pin-box"
+                                    type="password"
+                                    inputmode="numeric"
+                                    maxlength="1"
+                                    autocomplete="off"
+                                />
+                            </div>
+                            <button type="submit" class="unlock-btn">
+                                Abrir
+                            </button>
+                        </form>
+
+                        <p class="message" id="lockMessage"></p>
+                    </div>
+                </div>
+            </section>
+
+            <section
+                class="screen screen-heart"
+                id="heartScreen"
+                aria-hidden="true"
+            >
+                <div class="hero-copy">
+                    <h2>Josu</h2>
+                </div>
+                <canvas id="heartCanvas"></canvas>
+            </section>
+        </main>
+
+        <audio id="bgMusic" src="archivo.mp3" loop preload="auto"></audio>
+
+        <script src="script.js"></script>
+    </body>
+</html>
